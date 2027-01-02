@@ -1,8 +1,8 @@
 {
   "name": "星光咖啡馆导入器（KoiNah二改）",
   "icon": "icon.png",
-  "version": "1.1.14",
-  "versionCode": 20,
+  "version": "1.1.15",
+  "versionCode": 21,
   "description": "向小米手环 9 Pro《星光咖啡馆与死神之蝶》（cn.koinah.cafestella）按线路推送补全资源包（公共包+五条线路，可一键排队），并管理本地存档。公益开源，原作者其核，KoiNah 二改（API Level 4；奶油咖啡馆 UI，与主游戏区分）",
   "author": "其核（原作者）·KoiNah（二改）",
   "website": "",
